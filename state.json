@@ -1581,8 +1581,8 @@
   }
  ],
  "market": {
-  "price": 27405.36,
-  "price_time": "2026-12-02 13:30",
+  "price": 27456.0,
+  "price_time": "2026-12-02 15:30",
   "trend_ma": 28124.45,
   "daily_close": 27523.77,
   "uptrend": false
