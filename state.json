@@ -5,16 +5,16 @@
  "initial_balance": 100000.0,
  "strats": {
   "DAILY": {
-   "last_done": "2026-12-14",
+   "last_done": "2026-12-15",
    "position": null,
    "pending_entry": null,
    "pending_exit": null,
    "last_exit_bar": "2026-11-10",
    "halted": null,
    "info": {
-    "rsi": 25.3,
-    "exit_ma": 26357.68,
-    "as_of": "2026-12-14"
+    "rsi": 16.3,
+    "exit_ma": 26165.1,
+    "as_of": "2026-12-15"
    }
   }
  },
@@ -1583,8 +1583,8 @@
  "market": {
   "price": 25728.21,
   "price_time": "2026-12-15 15:30",
-  "trend_ma": 28202.93,
-  "daily_close": 25951.63,
+  "trend_ma": 28206.61,
+  "daily_close": 25728.48,
   "uptrend": false
  }
 }
